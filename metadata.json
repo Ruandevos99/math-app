@@ -1,0 +1,5 @@
+{
+  "name": "Math Genius",
+  "description": "Snap a photo of any math problem and get instant, step-by-step explanations from an AI math tutor.",
+  "requestFramePermissions": ["camera"]
+}
